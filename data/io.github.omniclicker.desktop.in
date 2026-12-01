@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Omni Clicker
+Keywords=autoclicker;auto-clicker;auto clicker;clicker;mouse;click;cps;jitter;
+GenericName=Auto Clicker
+Comment=Cross-platform autoclicker for Windows, X11 and Wayland
+Exec=@CMAKE_INSTALL_FULL_BINDIR@/omniclicker
+Icon=io.github.omniclicker
+Terminal=false
+Categories=Utility;Accessibility;
+StartupNotify=true

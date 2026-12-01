@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file alias="omniclicker-active-tray-icon.png">omniclicker-active-tray-icon.png</file>
+        <file alias="io.github.omniclicker.png">io.github.omniclicker.png</file>
+    </qresource>
+</RCC>
